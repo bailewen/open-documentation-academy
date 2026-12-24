@@ -1,36 +1,44 @@
 # Craft a constructive peer review
-The approaches you will learn in this tutorial can be applied to peer reviews on documentation and can be used to improve your feedback on any topic.
+This tutorial covers how to conduct a peer review of documentation but learning how to conduct peer review can be used to improve your feedback on any topic.
 
 ## Why are peer reviews important?
-A peer review is about making sure the content is the strongest version of itself—for now—while also making contributors feel valued and supported. It is a key skill to build early in your technical writing journey. Offering your perspective to other writers helps make the content clearer and more useful for readers. Peer reviews also help you collaborate effectively with other writers and stakeholders, and they strengthen your own writing over time.
+A peer review is about making sure the content is the strongest version of itself, for now, while also making contributors feel valued and supported. Peer reviews are an effective way to collaborate with other writers and stakeholders, and they strengthen your own writing over time.
 
-## How can I make my peer review constructive?
+## What you'll learn
+- How to identify the audience
+- How to the content
+- How to identify opportunities for improvement
+- How to provide examples
+- How to summarize
 
-### Start with the positive
-Start with the positive to create an environment where people feel valued and to encourage them to contribute again. You can begin your review by highlighting the things the contributor did well, or by thanking them for their contribution.
+### Identify the audience
+Good documentation starts with the reader. Always imagine yourself as a person who would actually be reading this document as that will frame your review. Read the content as if you were an end user experiencing it for the first time. Note your hopes and expectations and notice where they were met or where you were confused or disappointed or pleased and set at ease. Identify places where you had to go back and reread but also passages that made you smile.
 
-"Starting with the positive" doesn't mean one should only be positive. It is all about framing any changes you want the contributor to make in a constructive way. In the following sections, you will learn more about how to make your feedback comprehensible, specific, and actionable.
+### Read the content
+Read for meaning. Peer review is a collaborative endeavor. Your goal is not to find errors. Your goal is to find areas for improvement. Mistakes should be pointed out but your primary goal is to find ways to improve the content. When helping a friend face-to-face, you need to be a good listener. When helping a collaborator with a document, you need to be a good reader. Peer review is collaborative not adversarial.
 
-### Focus on the document
-When proposing improvements, focus your feedback on the document, the task, or the users, and not on the person. See how those two sentences feel different: _“**You** didn’t clarify this aspect.”_ and _“**The document** doesn’t clarify this aspect.”_ With this approach in mind, you reduce the risks that contributors may feel attacked or demotivated by your feedback.
+### Identify opportunities for improvement
+Often the best opportunities for improvement are times when you can see what the author intends to communicate but needs some help explaining their ideas clearly.
+Look for opportunities to simplify, reorganize, or possibly expand. 
 
-On the other hand, it is usually fine to talk about the person when giving positive feedback: _“I like how **you** approached this particular aspect.”_
+Make a concise list of issues you noticed. You might include items like:
+-	Confusing passages
+-	Missing information
+-	Items you wished were linked
+-	Concepts needing clarification
+-	Basic style or formatting issues
 
-### Explain your reasons
+### Provide concrete examples.
+Support your ideas with concrete examples and explain how to implement your feedback.
+Specificity is golden. Telling an author, "I found this passage confusing" is not as helpful as, "Your opening passage introduced three points but the content that followed only addressed two of them." Suggesting they add a link to a tutorial on debugging is not as useful as suggesting which word might be formatted as a link and suggesting a specific destination it might be linked to. If there are formatting issues, let them know exactly where they are.
 Provide guidance and explain the reasons why you are proposing changes. It helps contributors learn, and they will be able to spot mistakes or improvements by themselves in the future.
 
-### Provide concrete examples
-Support your ideas with concrete examples and explain how to implement your feedback.
 
 **_Note_**: Be mindful of the number of concrete examples you provide. Sometimes one or two key examples are enough to set the contributors up for success without overwhelming them.
-
-### Don’t forget the bigger picture
-Lastly, if you received a contribution that fell way below your expectations, it may be that there are improvements you can make in your contributor workflows. For example, are your README and contribution guidelines clear enough? Did you provide enough instructions in the original issue? Do they include all the relevant links a contributor might need? Are they explicit about what's expected? If not, these questions are a great place to start with to make general improvements.
-
-Asking the contributors for feedback about their experiences of contributing can also be really helpful, and will help to improve the experience for future contributors.
-
-## Summary
-When you put what you’ve learned so far into practice, a constructive peer review may look something like this: _“Thank you for your contribution, I like how you [**positive feedback**]. Additionally, **our users** would benefit from having this aspect explained because [**reasons**]. Here is how I would apply it: [**concrete example**]. Lastly, you can take a look at our **style guide** that I forgot to link in the initial issue (sorry for that!). ”_
+### Summarize
+A summary is the last thing you write, but should be your opening. Open with a short summary of your impressions, what you liked, any themes or repeating issues you noticed. Keep the tone positive and the content user focused. 
+When you put what you’ve learned so far into practice, a 
+constructive peer review may look something like this: _“Thank you for your contribution, I like how you [**positive feedback**]. Additionally, **our users** would benefit from having this aspect explained because [**reasons**]. Here is how I would apply it: [**concrete example**]. Lastly, you can take a look at our **style guide** that I forgot to link in the initial issue (sorry for that!). ”_
 
 ## Next steps
 If you are interested in learning more about how to format, label, and decorate your feedback, we encourage you to read about [Conventional Comments](https://conventionalcomments.org/).
