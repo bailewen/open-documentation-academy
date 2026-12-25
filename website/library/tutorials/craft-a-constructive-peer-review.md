@@ -3,8 +3,11 @@ This tutorial covers how to conduct a peer review of documentation. Learning how
 
 ## Why are peer reviews important?
 A peer review is about making sure the content is the strongest version of itself, for now, while also making contributors feel valued and supported. Peer reviews are an effective way to collaborate with other writers and stakeholders, and they strengthen your own writing over time.
-## Pre-requisites
-
+## Prerequisites
+The document's purpose and intended audience, from the author, issue, or pull request
+The style guide or contribution guidelines the document should follow
+Basic familiarity with the subject, or access to someone who can answer technical questions
+(Optional) A test environment, if the document includes steps you can verify
 ## Steps
 1.	Identify the audience
 2.	Read as an end user
@@ -15,14 +18,12 @@ A peer review is about making sure the content is the strongest version of itsel
 
 ### Identify the audience
 Good documentation starts with the reader. Always imagine yourself as a person who would actually be reading this document as that will frame your review. Is the content aimed at the casual desktop user just trying to set up their Wi-Fi, or is the intended audience a network admin setting up WireGuard (a VPN) between a home server and a laptop?
-
 ### Read as an end user
-For the first read through, note where you get confused or find yourself backing up and rereading passages. Those little mental hiccups are signs that the writing could be improved.
-Note your expectations and notice if information is provided when you expect it or need it or if you find yourself wondering stuck on an idea you wish had already been explained. 
-You only get one first impression. Take notes but don't get too bogged down in the details on your initial readthrough. On your first readthrough, just observe.
-
+For the first read-through, note where you get confused or find yourself backing up and rereading passages. Those little mental hiccups are signs that the writing could be improved.
+Note your expectations and notice if information is provided when you expect it or need it or if you find yourself stuck on an idea you wish had already been explained. 
+You only get one first impression. Take notes but don't get too bogged down in the details on your initial read-through. On your first readthrough, just observe.
 ### Read as a reviewer
-Your second pass is when you check for accuracy, verify subject matter, and look for gaps. This is when you stress test the information provided. If it is a how-to, you may want to test the steps against a real environment. If there are reference, you may want to check them. In this step, real domain knowledge can be a powerful tool.
+Your second pass is when you check for accuracy, verify subject matter, and look for gaps. This is when you stress test the information provided. If it is a how-to, you may want to test the steps against a real environment. If there are references, you may want to check them. In this step, real domain knowledge can be a powerful tool.
 
 Ask yourself:
 -	Does this make sense?
@@ -58,7 +59,7 @@ A summary is the last thing you write, but should be your opening. Open with a s
 When you put what you’ve learned so far into practice, a constructive peer review may look something like this: _“Thank you for your contribution, I like how you [**positive feedback**]. I noticed you had a tendency to [**recurring pattern**]. You might want ot consider [**recommendation**]. For instance [**example**] Additionally, **our users** would benefit from having this aspect explained because [**reasons**]. Here is how I would apply it: [**concrete example**]. Lastly, you can take a look at our **style guide** that I forgot to link in the initial issue (sorry for that!). ”_
 
 ## Next steps
-If you are interested in learning more about how to format, label, and decorate your feedback, we encourage you to read about [Conventional Comments](https://conventionalcomments.org/).
+If you are interested in learning more about how to format, label, and decorate your feedback, we encourage you to  about [Conventional Comments](https://conventionalcomments.org/).
 
 
 <!---
@@ -73,7 +74,7 @@ If you are interested in learning more about how to format, label, and decorate 
   * Are all steps accurate and free from mistakes?
   * Do the steps' code snippets work when followed?
 
-### Clarity and Readability
+### Clarity and ability
 
 * **Formatting and consistency**:
   * Are headings and subheadings used consistently?
