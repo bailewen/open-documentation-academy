@@ -4,10 +4,10 @@ This tutorial covers how to conduct a peer review of documentation. Learning how
 ## Why are peer reviews important?
 A peer review is about making sure the content is the strongest version of itself, for now, while also making contributors feel valued and supported. Peer reviews are an effective way to collaborate with other writers and stakeholders, and they strengthen your own writing over time.
 ## Prerequisites
--	The document's purpose and intended audience. You should be able to get this from the author, issue, or pull request. 
--	The style guide or contribution guidelines the document should follow.
--	Basic familiarity with the subject, or access to someone who can answer technical questions.
--	If the document includes steps you can verify, a test environment.
+-	**The document's purpose and intended audience:** You should be able to get this from the author, issue, or pull request. 
+-	**Familiarity with style requirements:** You should have access to the style guide or contribution guidelines the document should follow.
+-	**Domain knowledge:** You will need basic familiarity with the subject, or access to someone who can answer technical questions.
+-	**A test environment:** If the document includes steps you can verify, you will need a way to do so. 
 ## Steps
 1.	Identify the audience
 2.	Read as an end user
