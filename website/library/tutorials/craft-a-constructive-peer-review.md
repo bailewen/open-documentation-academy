@@ -31,6 +31,7 @@ Ask yourself:
 -	Are important details wrong or missing?
 -	Is the information complete?
 -	What assumptions are being made about the user and the resources?
+
 Take notes. Record any issues as you find them.
 
 ### Read as an information architect
