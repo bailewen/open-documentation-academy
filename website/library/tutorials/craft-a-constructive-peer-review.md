@@ -65,10 +65,7 @@ A summary is the last thing you write, but should be your opening. Open with a s
 
 When you put what you’ve learned so far into practice, a constructive peer review may look something like this: 
 
->_“Thank you for your contribution, I like how you [**positive feedback**]. The section on [**section name**] was nice but I think it might be even better if [**recommendation**]. Everything was [**positive feedback**], but I saw some places where I think we could improve the [**area for improvement**]. For example, I noticed [**recurring pattern**] in several places. I think it might work better if we [**recommendation**] instead. Additionally, **our users** would benefit from having [**concept**] explained because [**reasons**]. Here is how I would apply it: [**concrete example**]._
-
-
-
+>_“Thank you for your contribution, I like how you [**positive feedback**]. The section on [**section name**] was nice but I think it might be even better if [**recommendation**]. Everything was [**positive feedback**], but I saw some places where I think we could improve the [**area for improvement**]. For example, I noticed [**recurring pattern**] in several places. I think it might work better if we [**recommendation**] instead. Additionally, **our users** would benefit from having [**concept**] explained because [**reasons**]. Here is how I would apply it: [**concrete example**].”_
 
 ## Next steps
 If you are interested in learning more about how to format, label, and decorate your feedback, we encourage you to read about [Conventional Comments](https://conventionalcomments.org/).
@@ -86,7 +83,7 @@ If you are interested in learning more about how to format, label, and decorate 
   * Are all steps accurate and free from mistakes?
   * Do the steps' code snippets work when followed?
 
-### Clarity and readability
+### Clarity and Readability
 
 * **Formatting and consistency**:
   * Are headings and subheadings used consistently?
