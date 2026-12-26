@@ -20,7 +20,7 @@ A peer review is about making sure the content is the strongest version of itsel
 Good documentation starts with the reader. Always imagine yourself as a person who would actually be reading this document as that will frame your review. Is the content aimed at the casual desktop user just trying to set up their Wi-Fi, or is the intended audience a network admin setting up WireGuard (a VPN) between a home server and a laptop?
 ### Read as an end user
 For the first readthrough, note where you get confused or find yourself backing up and rereading passages. Those little mental hiccups are signs that the writing could be improved. But also note the areas you like and take notes on those as well. Note your expectations and notice if information is provided when you expect it or need it or if you find yourself stuck on an idea you wish had already been explained. 
-You only get one first impression. Take notes but don't get too bogged down in the details on your initial readthrough. On your first readthrough, just observe.
+You only get one first impression. Take notes but don't get too bogged down in the details on your initial readthrough. On your first readthrough.
 ### Read as a reviewer
 Your second pass is when you check for accuracy, verify subject matter, and look for gaps. This is when you stress test the information provided. If it is a how-to, this is when you test the steps against a real environment. If there are references, you may want to check them. In this step, real domain knowledge can be a powerful tool.
 
@@ -44,8 +44,8 @@ Make a concise list of things you liked and things you didn't. You can include p
 -	Clarity
 -	Readability
 -	Information chunking
-Say what worked well.
-And of course identify areas to improve. Look for"
+
+And of course identify areas to improve. Look for:"
 -	Confusing passages
 -	Missing information
 -	Items you wished were linked
@@ -63,7 +63,7 @@ A summary is the last thing you write, but should be your opening. Open with a s
 
 When you put what you’ve learned so far into practice, a constructive peer review may look something like this: 
 
->_“Thank you for your contribution, I like how you [**positive feedback**]. The section on [**section name**] was nice but I think it might be even better if [**recommendation**]. Everything was [**positive feedback**], but I saw some places >where I think we could improve the [**area for improvement**]. For example, I noticed [**recurring pattern**] in several places. I think it might work better if we [**recommendation**] instead. Additionally, **our users** would benefit from >having [**concept**] explained because [**reasons**]. Here is how I would apply it: [**concrete example**]._
+>_“Thank you for your contribution, I like how you [**positive feedback**]. The section on [**section name**] was nice but I think it might be even better if [**recommendation**]. Everything was [**positive feedback**], but I saw some places where I think we could improve the [**area for improvement**]. For example, I noticed [**recurring pattern**] in several places. I think it might work better if we [**recommendation**] instead. Additionally, **our users** would benefit from having [**concept**] explained because [**reasons**]. Here is how I would apply it: [**concrete example**]._
 >
 >_Lastly, you can take a look at our **style guide**, which I forgot to link in the initial issue (sorry for that!). ”_
 
