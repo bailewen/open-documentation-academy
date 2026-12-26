@@ -1,15 +1,21 @@
-# Craft a constructive peer review
-This tutorial covers how to conduct a peer review of documentation. Learning how to conduct peer review can be used to improve your feedback on any topic.
+# Crafting a constructive peer review
+In this tutorial, we will walk through the peer review process, with some sample documentation included to practice on. We want to work together to make sure the content is the strongest version of itself possible, while also making contributors feel valued and supported. 
 
-## Why are peer reviews important?
-A peer review is about making sure the content is the strongest version of itself, for now, while also making contributors feel valued and supported. Peer reviews are an effective way to collaborate with other writers and stakeholders, and they strengthen your own writing over time.
+Peer review is an effective way to collaborate with other writers and stakeholders, an important tool for quality control, and an excellent opportunity to learn and improve together. 
+
+By the time you have completed this tutorial, you will have:
+-	learned how to conduct a peer review.
+-	learned how to provide friendly constructive feedback.
+-	completed your first (practice) peer review.
+
+
 ## Prerequisites
-You will need to understand:
--	**Your audience:** You should be able to get the document's purpose and intended audience from the author, issue, or pull request. 
--	**Style requirements:** You should have access to the style guide or contribution guidelines the document should follow.
--	**The subject:** You will need basic familiarity with the subject, or access to someone who can answer technical questions.
+We will need to understand:
+-	**Our audience:** We should be able to get the document's purpose and intended audience from the author, issue, or pull request. 
+-	**Style requirements:** We will need access to the style guide or contribution guidelines the document should follow.
+-	**The subject:** We will need basic familiarity with the subject, or access to someone who can answer technical questions.
 
-If the document includes steps you can verify, you will also need a way to do so, preferably a test environment. 
+If the document includes steps we can verify, we will also need a way to do so, preferably a test environment. 
 ## Steps
 1.	Identify the audience
 2.	Read as an end user
@@ -19,14 +25,14 @@ If the document includes steps you can verify, you will also need a way to do so
 6.	Summarize
 
 ### Identify the audience
-Good documentation starts with the reader. Always imagine yourself as a person who would actually be reading this document as that will frame your review. Is the content aimed at the casual desktop user just trying to set up their Wi-Fi, or is the intended audience a network admin setting up WireGuard (a VPN) between a home server and a laptop?
+Good documentation starts with the reader. We always imagine ourselves as a person who would actually be reading this document as that will frame our review. Is the content aimed at the casual desktop user just trying to set up their Wi-Fi, or is the intended audience a network admin setting up WireGuard (a VPN) between a home server and a laptop?
 ### Read as an end user
-For the first readthrough, note where you get confused or find yourself backing up and rereading passages. Those little mental hiccups are signs that the writing could be improved. But also note the areas you like and take notes on those as well. Note your expectations and notice if information is provided when you expect it or need it or if you find yourself stuck on an idea you wish had already been explained. 
-You only get one first impression. Take notes but don't get too bogged down in the details on your initial readthrough. On your first readthrough.
+For the first readthrough, we note where we get confused or find ourself backing up and rereading passages. Those little mental hiccups are signs that the writing could be improved. But lets also note the areas we like and take notes on those as well. We note our expectations and notice if information is provided when we expect it or need it or if we find ourself stuck on an idea you wish had already been explained. 
+We only get one first impression. Take notes but don't get too bogged down in the details on our initial readthrough. 
 ### Read as a reviewer
-Your second pass is when you check for accuracy, verify subject matter, and look for gaps. This is when you stress test the information provided. If it is a how-to, this is when you test the steps against a real environment. If there are references, you may want to check them. In this step, real domain knowledge can be a powerful tool.
+Our second pass is when we check for accuracy, verify subject matter, and look for gaps. This is when we stress test the information provided. If it is a how-to, this is when we test the steps against a real environment. If there are references, we may want to check them. In this step, real domain knowledge can be a powerful tool.
 
-Ask yourself:
+Let's ask:
 -	Does this make sense?
 -	Are important details wrong or missing?
 -	Is the information complete?
@@ -34,15 +40,15 @@ Ask yourself:
 Take notes. Record any issues as you find them.
 
 ### Read as an information architect
-This is when you look for structural issues. 
+This is when we look for structural issues. 
 -	Is information chunked well?
 -	Do headings match the content that follows?
 -	If there is an outline near the beginning, does the document deliver as promised?
 
-This is the stage where you may find issues with the structure of the document. You may want to recommend information be rearranged in some way, or you may identify entire sections you feel the document lacks. Check for illogical transitions between sentences and paragraphs, but also get a bird's eye view of the content to see how it holds up as a whole. Look for opportunities to simplify, reorganize, or possibly expand.
+This is the stage where we may find issues with the structure of the document. We may want to recommend information be rearranged in some way, or we may identify entire sections we feel the document lacks. Check for illogical transitions between sentences and paragraphs, but also get a bird's eye view of the content to see how it holds up as a whole. Look for opportunities to simplify, reorganize, or possibly expand.
 
 ### Get specific
-Make a concise list of things you liked and things you didn't. You can include positive items like:
+Now it's time to make a concise list of things we liked and things we didn't. It's good to include positive items like:
 -	Clarity
 -	Readability
 -	Information chunking
@@ -50,20 +56,20 @@ Make a concise list of things you liked and things you didn't. You can include p
 And of course identify areas to improve. Look for:"
 -	Confusing passages
 -	Missing information
--	Items you wished were linked
+-	Items we wished were linked
 -	Concepts needing clarification
 -	Basic style or formatting issues
 
-Then support your ideas with concrete examples and explain how to implement your feedback.
-Specificity is golden. Telling an author, "I found this passage confusing" is not as helpful as, "Your opening passage introduced three points but the content that followed only addressed two of them." If there are formatting issues, let them know exactly where they are. Provide guidance and explain the reasons why you are proposing changes. It helps contributors learn, and they will be able to spot mistakes or improvements by themselves in the future.
+It's important to support our ideas with concrete examples and explain how to implement our feedback. Specificity is golden. Telling an author, "I found this passage confusing" is not as helpful as, "The opening passage introduced three points but the content that followed only addressed two of them." If there are formatting issues, point out exactly where in the document they are. We provide guidance and explain the reasons for proposed changes. It helps contributors learn and spot similar mistakes or opportunities for improvement by themselves in the future.
+
 
 
 **_Note_**: Be mindful of the number of concrete examples you provide. Sometimes one or two key examples are enough to set the contributors up for success without overwhelming them.
 
 ### Summarize
-A summary is the last thing you write, but should be your opening. Open with a short summary of your impressions, what you liked, any themes or repeating issues you noticed. Keep the tone positive and always keep the end user in mind. Never forget your audience.  
+A summary is the last thing we write, but it should be our opening. We open with a short summary of our impressions, what we liked, any themes or repeating issues we noticed. Keep the tone positive and focused on the document not the author.
 
-When you put what you’ve learned so far into practice, a constructive peer review may look something like this: 
+So let's put it all together. A constructive peer review may look something like this: 
 
 >_“Thank you for your contribution, I like how you [**positive feedback**]. The section on [**section name**] was nice but I think it might be even better if [**recommendation**]. Everything was [**positive feedback**], but I saw some places where I think we could improve the [**area for improvement**]. For example, I noticed [**recurring pattern**] in several places. I think it might work better if we [**recommendation**] instead. Additionally, **our users** would benefit from having [**concept**] explained because [**reasons**]. Here is how I would apply it: [**concrete example**]._
 >
