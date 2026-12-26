@@ -27,7 +27,7 @@ If the document includes steps we can verify, we will also need a way to do so, 
 ### Identify the audience
 Good documentation starts with the reader. We always imagine ourselves as the person who would actually be reading this document as that will frame our review. Is the content aimed at the casual desktop user just trying to set up their Wi-Fi, or is the intended audience a network admin setting up WireGuard (a VPN) between a home server and a laptop?
 ### Read as an end user
-For the first readthrough, we'll note where we get confused or find ourselves backing up and rereading passages. Those little mental hiccups are signs that the writing could be improved. But lets also note the areas we like and take notes on those as well. We note our expectations and notice if information is provided when we expect it or need it or if we find ourselves stuck on an idea you wish had already been explained. 
+For the first readthrough, we'll note where we get confused or find ourselves backing up and rereading passages. Those little mental hiccups are signs that the writing could be improved. But let's also note the areas we like and take notes on those as well. We note our expectations and notice if information is provided when we expect it or need it or if we find ourselves stuck on an idea we wish had already been explained. 
 We only get one first impression. We want to take notes but we don't want to get too bogged down in the details on our initial readthrough. 
 ### Read as a reviewer
 Our second pass is when we check for accuracy, verify subject matter, and look for gaps. This is when we stress test the information provided. If it is a how-to, this is when we test the steps against a real environment. If there are references, we may want to check them. In this step, real domain knowledge can be a powerful tool.
@@ -64,7 +64,7 @@ It's important to support our ideas with concrete examples and explain how to im
 
 
 
-**_Note_**: Be mindful of the number of concrete examples you provide. Sometimes one or two key examples are enough to set the contributors up for success without overwhelming them.
+**_Note_**: Be mindful of the number of concrete examples provided. Sometimes one or two key examples are enough to set the contributors up for success without overwhelming them.
 
 ### Summarize
 A summary is the last thing we write, but it should be our opening. We open with a short summary of our impressions, what we liked, any themes or repeating issues we noticed. Keep the tone positive and focused on the document, not the author.
